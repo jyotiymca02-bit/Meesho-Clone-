@@ -1,0 +1,267 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  cursor: pointer;
+}
+.body{
+  max-width: 999vw;
+  height: auto;
+  display: flex;
+}
+.navbar{
+  width: 100%;
+  height: 72px;
+  font-size: 15.5px;
+ position: fixed;
+ z-index: 1000;
+ overflow: hidden;
+    padding: 0px 61px;
+  display: flex;
+    background-color: white;
+  border: 1px solid rgb(212, 208, 208);
+  font-family: -apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+}
+img{
+  margin-top: 15px;
+width: 178px;
+height: 45px;
+}
+.search{
+  display: flex;
+}
+.search img{
+  display: flex;
+  width: 47px;
+  height: 44px;
+  margin-left: 35px;
+  margin-top: 10px;
+ padding:9px ;
+ border: 1px solid rgb(145, 143, 143);
+  border-right: none;
+      border-top-left-radius: 5px;
+      border-bottom-left-radius: 5px;
+}
+
+input{
+  width: 540px;
+  font-size: 15px;
+  margin-top: 10px ;
+  margin-right: 35px;
+  padding: 11px 20px 14px 0px;
+   border-bottom-right-radius: 5px;
+ border-top-right-radius: 5px;
+  border: 1px solid rgb(145, 143, 143);
+   border-left: none;
+}
+
+.right{
+  display: flex;
+width: 27%;
+margin-top: 26px;
+}
+
+.right-box a{
+  color: black;
+text-decoration: none;
+padding: 20px;
+}
+.line{
+ width: 2px;
+ height: 40px;
+  border-left: 3px solid rgb(221, 210, 210);
+}
+.profile-box{
+  width: 80px;
+  display: flex;
+}
+.profile-box a{
+  display: flex;
+  flex-direction: column;
+   font-weight: 480;
+  color: black;
+    text-decoration: none;
+}
+.profile-box img{
+  margin-top: 12px;
+  width: 33px;
+  height: 21px;
+  padding-left: 5px;
+}
+.profile-btn a:hover{
+  color:rgb(194, 62, 150);
+  padding-bottom: 13px;
+  border-bottom: 3px solid rgb(136, 50, 107);
+}
+
+.dropdown {
+  position: relative;
+  top: 75px;
+  right: 90px;
+    position: fixed;
+    right: 30px;
+  z-index: 200;
+  display: none;
+}
+.profile-box:hover .dropdown {
+  display: block;
+}
+
+/* Dropdown box */
+.profile_dropdown {
+ width: 250px;
+ height: 220px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px rgb(209, 207, 207);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+}
+/* Top section */
+.top_profile_dropdown {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.top_profile_dropdown span{
+  font-size: 18px;
+  font-weight: 500;
+  padding-bottom: 11px;
+}
+.top_profile_dropdown p{
+  color: rgb(113, 113, 113);
+  font-size: 12px;
+  font-weight: bold;
+}
+/* Button section */
+.btn_dropdown button {
+  cursor: pointer;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    color: rgb(255, 255, 255);
+    background: rgb(159, 32, 137);
+    border: none;
+    padding: 12px;
+    width: 100%;
+}
+
+.btn_dropdown button:hover {
+  background-color: rgb(136, 50, 107);
+}
+/* Bottom links */
+.profile_icon_item {
+  width: 100%;
+  font-size: 17px;
+  margin: 20px 0px;
+  border-top: 1px solid rgb(178, 176, 176);
+}
+.profile_icon_item img{
+  height: 27px;
+  margin-right: 5px;
+}
+.profile_icon_item p{
+  padding-top: 15px;
+}
+
+.profile_icon_item a {
+  text-decoration: none;
+  color: black;
+}
+
+.profile_icon_item a:hover {
+  color: rgb(194, 62, 150);
+}
+
+.cart {
+  width: 20px;
+  display: flex;
+flex-direction: column;
+margin-left: 25px;
+}
+.cart a{
+  color: black;
+    text-decoration: none;
+}
+
+.cart img{
+  width: 29px;
+  height: 25px;
+   margin-top: 12px;
+}
+
+ @media only screen and (max-width:900px) {
+  .navbar{
+  width: 100%;
+  height: 130px;
+  display: flex;
+ position: fixed;
+ z-index: 1000;
+    padding: 0px 30px;
+  display: flex;
+  border: 2px solid rgb(122, 121, 121);
+}
+img{
+  margin-top: 15px;
+width: 380px;
+height: 125px;
+}
+.search img{
+  display: flex;
+  width: 70px;
+  height: 67px;
+  margin-left: 100px;
+  margin-top: 15px;
+ padding:10px ;
+ border:1px  solid black ;
+      border-right: none;
+      border-top-left-radius: 5px;
+      border-bottom-left-radius: 5px;
+}
+input{
+  width: 70%;
+   height: 67px;
+  font-size: 29px;
+  margin-top: 15px ;
+  margin-right: 35px;
+  border:1px  solid black;
+  border-left: none;
+  padding: 11px 30px 14px 10px;
+}
+.right{
+  display: none;
+}
+.profile-box{
+  width: 90px;
+  display: flex;
+  margin-left: 38px;
+  margin-right: 50px;
+}
+.profile-box a{
+   font-size: 35px;
+}
+.profile-box img{
+  margin-top: 12px;
+  width: 70px;
+  height: 45px;
+  padding-left: 10px;
+}
+.cart {
+  width: 90px;
+  display: flex;
+flex-direction: column;
+margin-left: 60px;
+}
+.cart a{
+ font-size: 37px;
+ color: black;
+ font-weight: 480;
+}
+
+.cart img{
+   width: 60px;
+  height: 45px;
+   margin-top: 12px;
+}
+ }  

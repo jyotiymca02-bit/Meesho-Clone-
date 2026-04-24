@@ -1,0 +1,82 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    cursor: pointer;
+}
+.Banner1{
+    width: 100%;
+   height: 100%; 
+   display: flex; 
+}
+.banner1-img{
+    display: flex;
+      position: relative;
+      top: 120px;
+       width: 100%;
+    height: 100%;
+    
+}
+.Banner1 img{
+     width: 100%;
+    height: 418px;
+    margin: 0px;
+}
+
+ .banner1-btn{
+    position: absolute;
+    top: 83px;
+    right: 50px;
+    padding: 12px;
+ }
+
+.banner1-btn p{
+    font-weight: bold;
+   line-height: 60px;
+    font-size: 40px;
+    color: white;
+    }
+.banner1-btn button{
+    padding: 16px 50px;
+    font-size: 28px;
+    font-weight: 500;
+     color:  rgb(136, 50, 107);
+     background-color: white;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: none;
+}
+
+      @media only screen and (max-width:900px) {
+         .Banner1{
+          width:100%;
+          height: 100%;
+          display: flex;
+        }
+         .banner1-img img{
+          /* width: 400vw; */
+          width: 1550px;
+          height: 500px;
+          margin-top: 110px;
+        }
+  .banner1-btn{
+    position: absolute;
+    top: 190px;
+   left: 1090px;
+    padding: 12px;
+ }
+ .banner1-btn p{
+    width: 400px;
+   line-height: 50px;
+    font-size: 44px;
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 30px;
+    }
+.banner1-btn button{
+    width: 300px;
+    padding: 14px 40px;
+    font-size: 47px;
+    margin-top: 20px;
+}
+
+      } 

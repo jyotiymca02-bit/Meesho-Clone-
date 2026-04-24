@@ -1,0 +1,82 @@
+
+  .carousel-brands{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow: scroll;
+  background: rgb(240, 233, 255);
+}
+.out{
+  height: 155px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding-right: 20px;
+  animation: mover 16s infinite linear;
+}
+.carousel-brands::-webkit-scrollbar{
+  display: none;
+}
+.card{
+  height: 105px;
+  width: 200px;
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  flex-shrink: 0;
+}
+.card img{
+  height: 60px;
+  margin:0px 45px;
+}
+.carousel-brands:hover .out{
+  animation-play-state: paused ;
+}
+
+.bata{
+  height: 40px;
+}
+
+@keyframes mover {
+  from{ translate: 0;}
+  to{translate: -100%;}
+}
+
+ @media only screen and (max-width:900px) {
+   .carousel-brands{
+     width: 1550px;
+      height: 300px;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow: scroll;
+ background: rgb(240, 233, 255);
+}
+      .out{
+  height: 240px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding-right: 20px;
+}
+.card{
+  height: 220px;
+  width: 330px;
+  padding: 0px 40px;
+  flex-shrink: 0;
+}
+.card img{
+  height: 190px;
+  width: 300px;
+  margin:0px 100px;
+}
+
+.bata{
+  height: 10px;
+  width: 270px;
+  padding: 20px;
+}
+      } 

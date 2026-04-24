@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.color-container {
+  width: 86%;
+  padding:10px 0px;
+  margin: 0px 18px;
+  font-family: Arial;
+    border-bottom: 1px solid rgb(197, 196, 196);
+}
+
+/* Header */
+.color-header {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+margin: 7px 0px;
+  font-weight: bold;
+}
+.color-header span{
+  font-size: 17.5px;
+}
+
+.color-header img {
+    width: 20px;
+    height: 20px;
+    margin-left: 197px;
+    margin-top: 5px;
+}
+
+/* Content */
+.color-content {
+  margin-top: 10px;
+}
+
+/* Buttons */
+.color-list button {
+  padding: 9px 20px;
+  margin: 8px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+button{
+  font-size: 15.5px;
+  font-weight: 400;
+  color: rgb(109, 108, 108);
+}
+/* Show more */
+.show {
+  display: flex;
+  cursor: pointer;
+  margin: 20px 5px;
+  /* padding-bottom: 30px; */
+}
+.show span{
+ font-size: 15.5px;
+  color: purple;
+}
+
+ @media only screen and (max-width:900px) {
+
+.color-container {
+  width: 95%;
+  padding:10px 0px;
+  margin: 0px 18px;
+  font-family: Arial;
+    border-bottom: 1px solid rgb(197, 196, 196);
+}
+
+/* Header */
+.color-header {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+margin: 10px 0px;
+  font-weight: bold;
+}
+.color-header span{
+  font-size: 45px;
+}
+
+.color-header img {
+    width: 45px;
+    height: 45px;
+    margin-left: 170px;
+    margin-top: 10px;
+}
+
+/* Content */
+.color-content {
+  margin-top: 10px;
+}
+
+/* Buttons */
+.color-list button {
+  padding: 13px 28px;
+  margin: 30px;
+  border: 1.5px solid #ccc;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+button{
+  font-size: 30px;
+  font-weight: 400;
+  color: rgb(109, 108, 108);
+}
+/* Show more */
+.show {
+  display: flex;
+  cursor: pointer;
+  margin: 20px 5px;
+  /* padding-bottom: 30px; */
+}
+.show span{
+ font-size: 30px;
+  color: purple;
+}
+
+ }
